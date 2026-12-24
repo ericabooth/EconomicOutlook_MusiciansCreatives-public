@@ -1,5 +1,5 @@
 # Economic Outlook: Musicians & Creatives in Austin/Texas
-Working paper: Eric Booth  
+Working paper: Eric A. Booth  
 
 **Research questions:** How friendly are Texas and Austin policies, programs, and
 economic opportunities for working musicians in Austin, benchmarked against
@@ -8,4 +8,4 @@ musicians earn for gigs in Austin TX? Do any policy-relevant data capture the ec
 opportunities for musicians with fidelity and if not how does this impact relevant public
 policy?
 
-Data story and rull report: https://ericabooth.github.io/EconomicOutlook_MusiciansCreatives-public/
+Data story and full report: https://ericabooth.github.io/EconomicOutlook_MusiciansCreatives-public/
